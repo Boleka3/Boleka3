@@ -1,23 +1,55 @@
-<h1 align="center">Hello👋, It's Belal Youness</h1>
-<h3 align="center">I'm an IT student with a strong interest in networking, Security, and building tools that are both useful and efficient.</h3>
+# Hi, I'm Belal
 
-- 🔭 I’m currently working on **My Graduation Project**
+I'm a security engineer intern at **ADS TEK** in Cairo. Most of my time goes into building AI agents that do security work: they run the scans, read the results and write the report, so the team doesn't have to do it all by hand.
 
-- 🌱 I’m currently learning **- Network security and packet analysis - DevOps and Cloud - Penetration testing and ethical hacking**
+I graduated in IT from **Cairo University** (Faculty of Computers and Artificial Intelligence) in 2026. My graduation project, an AI pentest agent, got an A+.
 
-- 👯 I’m looking to collaborate on **Open-source tools and educational projects related to networking and Cyber Security**
+---
 
-- 👨‍💻 All of my projects are available at [https://github.com/Boleka3/Boleka3.git](https://github.com/Boleka3/Boleka3.git)
+### What I'm building right now
 
-- 📫 How to reach me **belalyouness494@gmail.com**
+**An AI security agent for ADS TEK.** One pipeline that covers penetration testing, SAST, DAST, IAST, SCA, RASP and SOC monitoring, so the company can rely on a single security checker. It runs on a local LLM (Ollama) and is automated with Harness. Its first run against a real staging website came back with real findings.
+*The repo is private, but I'm happy to talk about how it works.*
 
-- 📄 Know about my experiences [https://drive.google.com/drive/folders/1PhnS2T09uWBPezIDDxyY5YfNuw2ebwaj?usp=sharing](https://drive.google.com/drive/folders/1PhnS2T09uWBPezIDDxyY5YfNuw2ebwaj?usp=sharing)
+---
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/www.linkedin.com/in/belal-youness-se" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="www.linkedin.com/in/belal-youness-se" height="30" width="40" /></a>
-<a href="https://codeforces.com/profile/boleka" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codeforces.svg" alt="boleka" height="30" width="40" /></a>
-</p>
+### Projects
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> </p>
+| Project | What it does | Built with |
+|---|---|---|
+| [**Thaghrawy**](https://github.com/Boleka3/Thaghrawy) | AI agent that chains security tools from recon to exploitation to reporting. Runs tools in Docker, asks a human before anything risky, and writes two reports: a technical one for engineers and a short one for managers. Graduation project, A+ (196/200), team project. | Python, MCP, FastAPI, Docker, LLMs |
+| [**Scapy Network Toolkit**](https://github.com/Boleka3/Scapy-Network-Toolkit) | ARP subnet scanning, protocol-filtered packet capture to .pcap, custom packet crafting, and latency/throughput/jitter monitoring. | Python, Scapy |
+| [**EBHAM**](https://github.com/Boleka3/EBHAM-Network-Packet-Tracer-Project) | Enterprise network built in Packet Tracer: OSPF, DHCP, ACLs, AAA, Syslog/NTP and Layer 2 hardening (PortFast, BPDU Guard). Team project. | Cisco Packet Tracer |
+| [**FaceMask Recognition**](https://github.com/Boleka3/FaceMask-Recognition-Tool) | Mask / no-mask classifier with a neural network written from scratch, no ML libraries. 94% accuracy. | Python, NumPy |
+| [**Web Crawler & Search Engine**](https://github.com/Boleka3/Web-Crawler-Java) | Crawls Wikipedia and ranks pages with TF-IDF and cosine similarity over an inverted index. | Java, Jsoup |
+| [**BeBooky**](https://github.com/Boleka3/BeBooky_Django) | Library web app with accounts, browsing, categories and an admin panel. Team of 6. | Django, SQLite |
+
+---
+
+### Tools I actually use
+
+**Security:** Nmap · Burp Suite · Nuclei · Wireshark
+**Infrastructure:** FortiGate · Sophos · Windows Server & Active Directory · VMware ESXi · Linux · Docker
+**Code & AI:** Python · C++ · FastAPI · MCP · Ollama · Harness
+
+[![Skills](https://skillicons.dev/icons?i=python,cpp,fastapi,docker,linux,git)](https://skillicons.dev)
+
+---
+
+### Where I've been
+
+- **2026:** Security Engineer Intern, ADS TEK
+- **2026:** IS Intern, Seoudi HQ. Set up Windows Server and Active Directory, worked with FortiGate, built a Docker + Jenkins pipeline
+- **2026:** IT Intern, Newgiza Sports Club. Switches, routers, Sophos firewall, VMware ESXi
+- **ICMTC 2026 CTF:** solved all three forensics challenges (registry persistence, AS-REP roasting from a pcap)
+- **Training:** NTI Network Security (120 hrs) · Cisco NetAcad CCNA courses (ITN, SRWE) · AWS Academy Cloud Foundations · TryHackMe AI Security path
+
+---
+
+### Away from the keyboard
+
+I used to swim breaststroke competitively and still swim most weeks. I also teach math and made explainer videos for Flashat CU, a student YouTube channel at Cairo University. Teaching is how I check that I really understand something.
+
+---
+
+**Let's talk:** [LinkedIn](https://www.linkedin.com/in/belal-youness-se) · [belalyouness494@gmail.com](mailto:belalyouness494@gmail.com)
